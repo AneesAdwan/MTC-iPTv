@@ -1,6 +1,6 @@
-# The website (https://aneesadwan.github.io/MTC-iPTv/)
+# The website (https://aneesadwan.github.io/MTC-IPTV-Website/)
 # Publish MTC-iPTv 2.7.2 with the final VOD category fix. The Windows update feed (updates/) is published from the
-# private code (AneesAdwan/MTC-iPTv-src) — this repo only keeps the README and the releases.
+# private code (AneesAdwan/MTC-IPTV-Source) — this repo only keeps the README and the releases.
 # Started by the release script and after site changes; also every 6 hours as a safety net.
 name: Website
 
@@ -31,7 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          repository: AneesAdwan/MTC-iPTv-src
+          repository: AneesAdwan/MTC-IPTV-Source
           ssh-key: ${{ secrets.SRC_DEPLOY_KEY }}
       - name: Validate VOD module syntax
         run: node --input-type=module --check < src/movies.js
