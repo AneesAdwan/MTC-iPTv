@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://aneesadwan.github.io/MTC-iPTv/img/app-icon-192.png" width="110" alt="MTC-iPTv">
+<img src="https://aneesadwan.github.io/MTC-IPTV-Website/img/app-icon-192.png" width="110" alt="MTC-iPTv">
 
 # MTC-iPTv
 
 ### آلاف القنوات المباشرة من كل دول العالم — مجانًا، وعلى كل أجهزتك
 
-[![Watch now](https://img.shields.io/badge/Watch_now-Website-FF2D55?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aneesadwan.github.io/MTC-iPTv/)
-[![Download](https://img.shields.io/badge/Download-Windows_·_Android_·_Mac_·_iPhone-FF7A1A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AneesAdwan/MTC-iPTv/releases)
+[![Watch now](https://img.shields.io/badge/Watch_now-Website-FF2D55?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aneesadwan.github.io/MTC-IPTV-Website/)
+[![Download](https://img.shields.io/badge/Download-Windows_·_Android_·_Mac_·_iPhone-FF7A1A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AneesAdwan/MTC-IPTV-Website/releases)
 
 </div>
 
@@ -15,7 +15,7 @@
 
 ## ⬇️ حمّل التطبيق
 
-افتح **[صفحة الإصدارات](https://github.com/AneesAdwan/MTC-iPTv/releases)** وحمّل من **أول إصدار بالأعلى** الملف المناسب لجهازك:
+افتح **[صفحة الإصدارات](https://github.com/AneesAdwan/MTC-IPTV-Website/releases)** وحمّل من **أول إصدار بالأعلى** الملف المناسب لجهازك:
 
 | جهازك | الملف اللي بتحمّله |
 |:--|:--|
@@ -26,7 +26,7 @@
 | 🍎 **ماك** | الملف اللي آخره `macos.dmg` |
 | 📱 **آيفون** | الملف اللي آخره `ios-unsigned.ipa` |
 
-> 💡 **أسهل طريقة:** ادخل على [الموقع](https://aneesadwan.github.io/MTC-iPTv/) — بأعلاه شريط «حمّل التطبيق» بيعرف جهازك وبيعطيك النسخة المناسبة بضغطة وحدة.
+> 💡 **أسهل طريقة:** ادخل على [الموقع](https://aneesadwan.github.io/MTC-IPTV-Website/) — بأعلاه شريط «حمّل التطبيق» بيعرف جهازك وبيعطيك النسخة المناسبة بضغطة وحدة.
 
 ## 🛠️ التثبيت
 
@@ -81,7 +81,7 @@
 
 **ليش في قناة ما بتشتغل؟** القنوات من روابط بث عامة على الإنترنت وممكن تتوقف أحيانًا. التطبيق بيجرّب سيرفر تاني لحاله، وفيك تبلّغ عنها من زر 🚩 بالمشغّل.
 
-**كيف بتواصل معكم؟** من [الموقع](https://aneesadwan.github.io/MTC-iPTv/) أو من قسم «حول» داخل التطبيق.
+**كيف بتواصل معكم؟** من [الموقع](https://aneesadwan.github.io/MTC-IPTV-Website/) أو من قسم «حول» داخل التطبيق.
 
 </div>
 
