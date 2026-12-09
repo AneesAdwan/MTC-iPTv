@@ -1,5 +1,5 @@
 # macOS + iPhone builds of a release (started by the release script after Windows + Android are published).
-# The code is private (AneesAdwan/MTC-iPTv-src): it is checked out with a read-only deploy key.
+# The code is private (AneesAdwan/MTC-IPTV-Source): it is checked out with a read-only deploy key.
 # Not signed with an Apple developer account (owner decision 2026-10-19):
 #   • macOS: .dmg — first open with right-click → Open (Gatekeeper).
 #   • iPhone: unsigned .ipa — install with AltStore / Sideloadly.
@@ -31,7 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          repository: AneesAdwan/MTC-iPTv-src
+          repository: AneesAdwan/MTC-IPTV-Source
           ref: ${{ inputs.ref || inputs.tag }}
           ssh-key: ${{ secrets.SRC_DEPLOY_KEY }}
 
