@@ -41,7 +41,7 @@ permissions:
 jobs:
   work:
     name: run jobs
-    if: github.repository == 'AneesAdwan/MTC-iPTv'
+    if: github.repository == 'AneesAdwan/MTC-IPTV-Website'
     runs-on: ubuntu-latest
     timeout-minutes: 35 # > max_minutes (25) + build; the worker yields its job before its window ends
     defaults:
@@ -65,8 +65,8 @@ jobs:
       - uses: actions/checkout@v4
         if: steps.secrets.outputs.ok == 'true'
         with:
-          # the code is private (AneesAdwan/MTC-iPTv-src): read-only deploy key
-          repository: AneesAdwan/MTC-iPTv-src
+          # the code is private (AneesAdwan/MTC-IPTV-Source): read-only deploy key
+          repository: AneesAdwan/MTC-IPTV-Source
           ssh-key: ${{ secrets.SRC_DEPLOY_KEY }}
 
       - uses: dart-lang/setup-dart@v1
